@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+# environnement virtuel
+crunch_venv/
+
+# outputs YOLO
+outputs/
+
+# rapports générés
+reports/
+
+# variables d'environnement
+
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# vidéos
+video/
+
+llama/
+vlm_model/
+*.gguf
+*.pt
+.env
